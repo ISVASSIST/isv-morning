@@ -2244,3 +2244,13 @@ JOKE: Why did the fencer leave voting until the very last minute on election day
 INSIGHT: Your AI Allowance Just Got Smaller: Match the Model to the Job
 QUOTE: "The ballot is stronger than the bullet." — Abraham Lincoln (attributed)
 ---
+DATE: Sunday, 29 November 2026
+SCIENCE: ATLAS collaboration at CERN's LHC reports excess of collisions with a target pattern, possible first hint of QCD instanton processes (hidden vacuum structure), arXiv preprint — covered Phys.org 27 November 2026
+ROBOTICS: Yandex reportedly plans humanoid parcel-delivery pilot by end of 2026, rovers to building entrance then humanoids carry inside — Meduza/Kommersant, 27 November 2026
+FACT: Joan Kirner became Victoria's first female premier in 1990 without winning an election, after taking over from John Cain, and lost the 1992 election to Jeff Kennett, making Jess Wilson the first woman to win the job at the ballot box.
+FACT: NASA's DART impact on Dimorphos in September 2022 shortened its orbit around Didymos by about 32 minutes, the first deliberate change to a celestial body's motion.
+FACT: The name "Black Friday" is usually traced to Philadelphia police in the 1950s and '60s, describing the traffic chaos as shoppers poured into the city after US Thanksgiving.
+JOKE: Why was the roofer so relaxed about Victoria's election result?
+INSIGHT: New Government, New Rules: Use AI to Track the Policy Changes That Hit Your Business
+QUOTE: "Change is the law of life. And those who look only to the past or present are certain to miss the future." — John F. Kennedy
+---
