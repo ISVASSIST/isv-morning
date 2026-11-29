@@ -2254,3 +2254,13 @@ JOKE: Why was the roofer so relaxed about Victoria's election result?
 INSIGHT: New Government, New Rules: Use AI to Track the Policy Changes That Hit Your Business
 QUOTE: "Change is the law of life. And those who look only to the past or present are certain to miss the future." — John F. Kennedy
 ---
+DATE: Monday, 30 November 2026
+SCIENCE: Carnegie Mellon-led study (Physical Review Letters) explains why compressed brittle materials split lengthwise: loading plates stop ends spreading, creating a small internal tension pocket (~1% of compression) — covered Phys.org 28 November 2026
+ROBOTICS: Samsung board approves debut of its first in-house humanoid robot at CES 2027 (6-9 Jan) after 90-minute demo on 26 November, hand dexterity focus, factory PoC H2 2027 — Financial News, 29 November 2026
+FACT: The first Consumer Electronics Show was held in New York City in June 1967 and drew about 17,500 people; it has been held in Las Vegas since the 1990s.
+FACT: OPEC was founded in Baghdad in September 1960 by five countries: Iran, Iraq, Kuwait, Saudi Arabia and Venezuela.
+FACT: The ICC's Rome Statute came into force on 1 July 2002; the Philippines quit the court in 2019 but the ICC kept jurisdiction over crimes alleged while it was a member.
+JOKE: Why isn't the electrician worried about Samsung's new humanoid robot with 40 motors in its hands?
+INSIGHT: Lost Quotes Are Free Lessons: Ask AI Why You Didn't Win the Job
+QUOTE: "Don't wait. The time will never be just right." — Napoleon Hill (attributed)
+---
