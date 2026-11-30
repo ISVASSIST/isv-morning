@@ -2264,3 +2264,13 @@ JOKE: Why isn't the electrician worried about Samsung's new humanoid robot with 
 INSIGHT: Lost Quotes Are Free Lessons: Ask AI Why You Didn't Win the Job
 QUOTE: "Don't wait. The time will never be just right." — Napoleon Hill (attributed)
 ---
+DATE: Tuesday, 01 December 2026
+SCIENCE: Umeå University study (Science Advances) finds Vibrio cholerae nutrient transporter GlpT also lets in arsenate and antibiotic fosfomycin; less GlpT made at high cell density — Phys.org 30 November 2026
+ROBOTICS: PIA Automation tests AGIBOT I-Bot 2.0 wheeled humanoid on material feeding at Siemens Amberg relay line, deployment target H1 2027 — GlobeNewswire 30 November 2026
+FACT: Vibrio cholerae was first described by Filippo Pacini in 1854, about 30 years before Robert Koch identified it again in 1883.
+FACT: Australia starts its seasons on the first of the month, so summer begins 1 December; many northern hemisphere countries count summer from the June solstice.
+FACT: Spain's Congress of Deputies has had 350 seats since the first democratic election after Franco in 1977, so a majority needs 176.
+JOKE: Why did the landscaper switch off Google's new AI training setting the moment it appeared?
+INSIGHT: Do a 15-Minute Data Check on the AI Tools Your Business Already Uses
+QUOTE: "Small deeds done are better than great deeds planned." — Peter Marshall
+---
