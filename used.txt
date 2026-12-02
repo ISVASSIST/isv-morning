@@ -2284,3 +2284,13 @@ JOKE: Why did the plumber's apprentice quit after his very first day?
 INSIGHT: Set Up an AI Recall Watch for the Gear Your Crew Actually Uses
 QUOTE: "Patience is bitter, but its fruit is sweet." — Jean-Jacques Rousseau (attributed)
 ---
+DATE: Thursday, 03 December 2026
+SCIENCE: University of Chicago lateral p-n colloidal quantum dot (HgTe) mid-infrared detector, up to ~70% efficiency at 4 µm, cheap to make (Nature Photonics, 27 Nov) — Phys.org 1 December 2026
+ROBOTICS: Fortune Brainstorm Tech Macau: PaXini AI's Michael Hsu (imitation learning) vs Mech-Mind's Tianlan Shao (self-learning) split on robot training; China ~95% of H1 2026 humanoid shipments (IDC) — Fortune 2 December 2026
+FACT: Infrared light was discovered in 1800 by William Herschel, who found a thermometer beyond the red end of a prism's spectrum got warmer with no visible light on it.
+FACT: Sydney-born oceanographer Paul Scully-Power became the first Australian-born person in space, flying on Space Shuttle Challenger in October 1984.
+FACT: The F-35 is built by Lockheed Martin; the RAAF's full fleet of 72 F-35As was delivered by the end of 2024, with Australian companies making parts for F-35s worldwide.
+JOKE: Why did the painter turn up to a 31-degree job wearing two jumpers?
+INSIGHT: Customers Are Shifting to Essentials: Use AI to Split Every Quote Into Must-Do and Can-Wait
+QUOTE: "Do not save what is left after spending, but spend what is left after saving." — Warren Buffett (attributed)
+---
