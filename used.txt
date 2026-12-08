@@ -2344,3 +2344,13 @@ JOKE: Why was the locksmith the only one not nervous about Friday's budget cuts?
 INSIGHT: Friday's Budget Update Will Be Full of Jargon: Have AI Pull Out the Bits That Affect Your Business
 QUOTE: "Pressure is a privilege." — Billie Jean King
 ---
+DATE: Wednesday, 09 December 2026
+SCIENCE: SwRI-led study (Deienno, Astrophysical Journal Letters) says young PDS 70 system (~370 ly, ~5.4 Myr) is a scaled analog of the early solar system, using 150 N-body simulations vs ALMA dust data — EurekAlert/Scientific Frontline ~7-8 December 2026
+ROBOTICS: Pudu Robotics debuts upgraded full-size bipedal PUDU D9 humanoid (170 cm, 65 kg, 42 DoF, DH11 hands) internationally at GITEX GLOBAL Dubai with "Smart Mall" multi-robot showcase — Robotics Tomorrow 8 December 2026
+FACT: Australia's first postmaster was Isaac Nichols, a former convict appointed in Sydney in 1809. He ran the colony's post office from his own house in George Street, collecting letters and parcels from arriving ships and charging people a fee to pick them up.
+FACT: The first-ever Test cricket match was played at the MCG in March 1877, and Australia beat England by 45 runs. When the two teams played the Centenary Test at the MCG in 1977, Australia won by exactly 45 runs again.
+FACT: Neptune was found with maths before anyone saw it. French mathematician Urbain Le Verrier worked out where it should be from wobbles in Uranus's orbit, and in September 1846 astronomer Johann Galle found it on his first night of looking, within about a degree of the predicted spot.
+JOKE: Why was the stonemason so calm when business confidence hit its lowest level since 2020?
+INSIGHT: After the Australia Post Leak, Have AI Write a Simple Payment-Change Check for Your Office
+QUOTE: "The road to success is always under construction." — Lily Tomlin (attributed)
+---
