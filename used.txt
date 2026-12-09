@@ -2354,3 +2354,13 @@ JOKE: Why was the stonemason so calm when business confidence hit its lowest lev
 INSIGHT: After the Australia Post Leak, Have AI Write a Simple Payment-Change Check for Your Office
 QUOTE: "The road to success is always under construction." — Lily Tomlin (attributed)
 ---
+DATE: Thursday, 10 December 2026
+SCIENCE: Science Advances study (Robitaille et al.) finds red ochre residues and hide-working wear on three horse-rib lissoirs from Salzgitter-Lebenstedt, Germany: Neanderthals used ochre to process hides at least 51,000 years ago — Phys.org 9 December 2026
+ROBOTICS: Amazon confirms small-scale test of four-legged, wheeled, stair-climbing Rivr delivery robots working from vans in Austin, Texas — TechRadar/The Next Web/Quartz 8-9 December 2026
+FACT: Riyadh's Kingdom Centre, the tower hit this week, is about 302 metres tall and is famous for the huge upside-down arch cut through the top. A sky bridge about 65 metres long spans the gap, and visitors can walk across it for views over the city.
+FACT: The red in red ochre comes from hematite, a form of iron oxide, which is chemically very close to the red-brown rust that forms on steel. Iron oxide pigments are still used today in primers, paints, bricks and concrete colouring.
+FACT: In the 1650s, Otto von Guericke, the mayor of Magdeburg, the city where Saxony-Anhalt's parliament sits, showed off air pressure by pumping the air out of two copper hemispheres fitted together. Teams of horses couldn't pull them apart, but once air was let back in, they simply fell open.
+JOKE: Why isn't the courier driver worried about Amazon's new stair-climbing delivery robots?
+INSIGHT: Keep a Two-Week Time Diary, Then Ask AI Which Office Job to Hand Over First
+QUOTE: "Pleasure in the job puts perfection in the work." — Aristotle
+---
