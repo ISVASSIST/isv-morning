@@ -2364,3 +2364,13 @@ JOKE: Why isn't the courier driver worried about Amazon's new stair-climbing del
 INSIGHT: Keep a Two-Week Time Diary, Then Ask AI Which Office Job to Hand Over First
 QUOTE: "Pleasure in the job puts perfection in the work." — Aristotle
 ---
+DATE: Friday, 11 December 2026
+SCIENCE: University of Calgary study (Science Advances) finds weak magnetic fields (0.25–1 mT) raise pigment cells around Xenopus tadpole eyes up to 75%, only with light and intact eyes, consistent with radical pair mechanism — EurekAlert 9-10 December 2026
+ROBOTICS: Reflection Robotics unveils RM-1 model that teaches existing factory robot arms new tasks from one demonstration (<30 min data collection), pilots with large manufacturers — Unite.AI 10 December 2026
+FACT: The African clawed frog, the species in this week's tadpole study, was once used as a pregnancy test. From the 1930s to the 1960s, a woman's urine was injected into a female frog, and if she was pregnant, the frog would lay eggs within about a day.
+FACT: The Nobel Peace Prize is the only Nobel awarded in Oslo, Norway, rather than Stockholm, because Alfred Nobel's will gave the job of choosing the winner to a committee appointed by the Norwegian parliament. The prizes are presented each year on 10 December, the anniversary of Nobel's death in 1896.
+FACT: Melbourne's hottest day on record was 7 February 2009, Black Saturday, when the city reached 46.4°C.
+JOKE: Why wasn't the signwriter worried about all the cuts in today's budget update?
+INSIGHT: Before You Plug an AI Assistant Into Your Books, Write a One-Page Access List
+QUOTE: "Hard work beats talent when talent doesn't work hard." — Tim Notke
+---
