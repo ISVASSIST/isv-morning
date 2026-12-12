@@ -2384,3 +2384,13 @@ JOKE: Why was the ice-cream van owner the only small business owner smiling at t
 INSIGHT: Treasury Says 2027 Will Be Slower: Have AI Run Three Cash-Flow Scenarios Before the Christmas Break
 QUOTE: "A good leader takes a little more than his share of the blame, a little less than his share of the credit." — Arnold H. Glasow
 ---
+DATE: Sunday, 13 December 2026
+SCIENCE: TU Wien physicists use electron-photon entanglement for "ghost imaging" in an electron microscope, imaging a mask the electrons never touched — Phys.org 11 December 2026
+ROBOTICS: Humanoid CEO Artem Sokolov predicts wheeled humanoids will lead industrial adoption in 2027 (11 PoCs, US$152M Series A at US$1.35B valuation) — Robotics & Automation News 11 December 2026
+FACT: Commonwealth Bank started business in Melbourne, not Sydney. It opened on 15 July 1912 with a single office in Melbourne, which was then the seat of the federal government, and the bank was owned by the government until it was fully privatised in 1996.
+FACT: The Parliament of Catalonia, where thousands of supporters greeted Carles Puigdemont on Saturday, sits in a building that was originally the arsenal of a fortress, the Ciutadella, built by King Philip V after he captured Barcelona in 1714.
+FACT: The electron microscope was invented in 1931 by Ernst Ruska and Max Knoll in Berlin, but Ruska didn't receive the Nobel Prize in Physics for it until 1986, more than half a century later.
+JOKE: Why wasn't the old-school carpenter bothered when the CommBank app went down on Saturday night?
+INSIGHT: New Privacy Rules on Automated Decisions: Ask AI to Help You List Where Software Makes the Call in Your Business
+QUOTE: "By failing to prepare, you are preparing to fail." — Benjamin Franklin (attributed)
+---
