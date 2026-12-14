@@ -2404,3 +2404,13 @@ JOKE: Why wasn't the furniture removalist worried when the share market had its 
 INSIGHT: Christmas Shutdown in Two Weeks: Have AI Draft Your Customer Notice, Out-of-Office Reply and Emergency Contact Plan Today
 QUOTE: "Inspiration is for amateurs. The rest of us just show up and get to work." — Chuck Close
 ---
+DATE: Tuesday, 15 December 2026
+SCIENCE: ETH Zurich-led team (with Technion; Nature, "Attosecond interferometry of electron recollision in solutions") times electron recollision in water (~124 as/eV) and ethanol (~208 as/eV) with attosecond precision — Phys.org/EurekAlert 13 December 2026
+ROBOTICS: LG Display to unveil "Real-Face Display" OLED face screen with eye tracking for humanoid robots at CES 2027 (CES Innovation Award) — Seoul Economic Daily/Digital Trends 13-14 December 2026
+FACT: An attosecond is so short that there are about as many attoseconds in one second as there have been seconds in roughly 31.7 billion years, more than twice the age of the universe.
+FACT: Woolworths opened its first store in Sydney's Imperial Arcade on 5 December 1924, under the name 'Woolworths Stupendous Bargain Basement'. The founders borrowed the name from the American F.W. Woolworth chain, which hadn't registered it in Australia, and the two companies have never been related.
+FACT: Gansu, the Chinese province hit by Monday's earthquake, is home to the Mogao Caves near Dunhuang. In 1900, a monk found a sealed 'library cave' there holding tens of thousands of old manuscripts, including a copy of the Diamond Sutra printed in the year 868, the oldest known dated printed book in the world.
+JOKE: Why wasn't the plumber surprised when Meta blamed Monday's outage on 'a technical issue in an internal system'?
+INSIGHT: AI Can Now Edit Photos Without a Trace: Start an Untouched Photo Record for Every Job
+QUOTE: "The bitterness of poor quality remains long after the sweetness of low price is forgotten." — Benjamin Franklin (attributed)
+---
