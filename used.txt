@@ -2424,3 +2424,13 @@ JOKE: Why wasn't the electrician interested in Google's new AI agent that sends 
 INSIGHT: Housing Is Down $500 Billion: Have AI Turn Your Job Photos Into a One-Page Capability Statement for Industrial Clients
 QUOTE: "In the middle of difficulty lies opportunity." — Albert Einstein (attributed)
 ---
+DATE: Thursday, 17 December 2026
+SCIENCE: University of Colorado Boulder team (Christy McCain, Journal of Mammalogy) describes Sorex miipuvuchi, a ~2 g shrew from Colorado's San Juan Mountains, the first new US land mammal since 1938 (only nine specimens) — Phys.org 15 December 2026
+ROBOTICS: Boston Dynamics partners with US delivery firm Veho to put Spot robot dogs on parcel runs from van to doorstep, testing in Boston area, wider rollout H2 2027 — Boston Globe/Business Wire 15 December 2026
+FACT: On 15 October 1970, a 112-metre span of the West Gate Bridge collapsed during construction, killing 35 workers. It remains Australia's worst industrial accident, and the bridge didn't open to traffic until November 1978.
+FACT: United Nations peacekeepers were awarded the Nobel Peace Prize in 1988. The first UN peacekeeping mission was set up in 1948 to monitor the ceasefire after the Arab-Israeli war, and it is still running today.
+FACT: The Etruscan shrew is one of the smallest mammals on Earth by weight, at about 1.8 grams, lighter than a single Australian 5-cent coin (about 2.8 grams). Its heart can beat up to about 1,500 times a minute.
+JOKE: Why wasn't the garage door technician impressed by Boston Dynamics' new robot dog that walks parcels up to the front door?
+INSIGHT: Fake IT Helpdesk Calls Are Getting More Convincing: Set a Call-Back Rule Before Anyone Grants Remote Access
+QUOTE: "Security is a process, not a product." — Bruce Schneier
+---
