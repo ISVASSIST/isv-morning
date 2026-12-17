@@ -2434,3 +2434,14 @@ JOKE: Why wasn't the garage door technician impressed by Boston Dynamics' new ro
 INSIGHT: Fake IT Helpdesk Calls Are Getting More Convincing: Set a Call-Back Rule Before Anyone Grants Remote Access
 QUOTE: "Security is a process, not a product." — Bruce Schneier
 ---
+
+DATE: Friday, 18 December 2026
+SCIENCE: Astronomers using Gemini South's GHOST spectrograph accidentally find UMP-DLA-1, the most chemically pristine galaxy/gas cloud ever seen (almost pure Big Bang hydrogen and helium, ~1 billion years after the Big Bang) — ScienceDaily 17 December 2026
+ROBOTICS: CNBC on Asia's race to bring robots into everyday life — Singapore's Punggol Digital District robot sandbox (50+ robots), Japan's robot deployment plan, and at least 29 Chinese robotics firms gone bust since 2025 — CNBC 17 December 2026
+FACT: Hydrogen and helium make up about 98% of all ordinary matter in the universe by mass; every other element makes up the remaining ~2%, almost all of it made inside stars.
+FACT: The US has leased Guantánamo Bay from Cuba since 1903 for about US$4,085 a year, and Cuba's government has refused to cash the rent cheques since shortly after the 1959 revolution.
+FACT: In the ABS Labour Force Survey, you count as "employed" if you did at least one hour of paid work in the reference week, an international standard.
+JOKE: Why are pest controllers the most popular tradies at the end-of-year Christmas party?
+INSIGHT: Before the Christmas Break, Use AI to Build a 'Who Has the Logins' Register for Your Business
+QUOTE: "Plans are of little importance, but planning is essential." — Winston Churchill (attributed)
+---
