@@ -2485,3 +2485,13 @@ JOKE: Why isn't the old toymaker worried about retailers pulling AI chatbot toys
 INSIGHT: Retailers Just Pulled AI Toys That Failed Testing: Test Any AI Tool Before It Talks to Your Customers
 QUOTE: "Wherever you go, no matter what the weather, always bring your own sunshine." — Anthony J. D'Angelo
 ---
+DATE: Wednesday, 23 December 2026
+SCIENCE: FRIB (Michigan) measurement of potassium-54 beta decay to calcium-54 supports two-body weak currents as the reason beta decay runs slower than predicted (Xu et al., Nature Communications, December 2026) — Phys.org 22 December 2026
+ROBOTICS: Beijing's X-Humanoid puts wheels instead of legs on TianYi 3.0 industrial humanoid (11 kg per arm, ~1,000 hours between failures) — Digitimes 22 December 2026
+FACT: Festivus (23 December) was a real family tradition of Seinfeld writer Dan O'Keefe, invented by his father in the 1960s; the aluminium pole was added for the 1997 episode, the real family nailed a clock in a bag to the wall.
+FACT: Tomato flowers need buzz pollination: bumblebees and Australia's native blue-banded bees vibrate the pollen loose with their flight muscles, honeybees can't.
+FACT: Nvidia's Blackwell chips are named after mathematician David Blackwell, the first Black scholar inducted into the US National Academy of Sciences.
+JOKE: Why is Festivus the flagpole installer's favourite holiday?
+INSIGHT: Backups Only Count If They Work: Have AI Write a 20-Minute Restore Test Before You Lock Up for Christmas
+QUOTE: "If you can't stand the heat, get out of the kitchen." — popularised by Harry S. Truman
+---
