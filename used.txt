@@ -2575,3 +2575,13 @@ JOKE: Why is the calendar printer so relaxed on New Year's Eve?
 INSIGHT: A Rejected Invoice Restarts the Clock: Have AI Check Yours Before You Hit Send
 QUOTE: "Ring out the old, ring in the new, ring, happy bells, across the snow." — Alfred, Lord Tennyson, In Memoriam A.H.H.
 ---
+DATE: Friday, 1 January 2027
+SCIENCE: DEAP-3600 finds first evidence of solar neutrino absorption on argon, six candidate events (Physical Review Letters) — Phys.org 31 December 2026
+ROBOTICS: Two Xiaomi humanoids running Xiaomi-Robotics-2 fold 3,294 boxes in a 20-hour run at its EV factory — announced 30 December 2026
+FACT: 46 BC was the longest year on record at 445 days, stretched by Julius Caesar to realign the Roman calendar, the 'year of confusion'.
+FACT: Ceres, the largest object in the asteroid belt, was discovered on New Year's Day 1801 by Giuseppe Piazzi in Sicily.
+FACT: Earth is closest to the Sun in early January, about 5 million km nearer than in July; seasons come from the planet's tilt.
+JOKE: Why doesn't the demolition contractor bother with New Year's resolutions?
+INSIGHT: AI Doesn't Always Own Up: Ask 'What Went Wrong?' Before You Trust a Finished Job
+QUOTE: "For last year's words belong to last year's language, and next year's words await another voice." — T. S. Eliot, Little Gidding
+---
